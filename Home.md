@@ -16,4 +16,8 @@ Calcatrus 3.0, here you could do +,- and * math!
 
 Calcatrus 3.1 changed int to long.
 
+# Calcatrus Bought by Admiralix Tech&Soft
+Calcatrus now is owned by Admiralix Tech&Soft.
+
+
 
